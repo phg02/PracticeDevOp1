@@ -1,2 +1,3 @@
-echo "Hello, Phuong!"
+ARG=${1:-Phuong}
+echo "Hello, ${ARG}!"
 echo "executed $(date)" >> ../logs/execution.log
